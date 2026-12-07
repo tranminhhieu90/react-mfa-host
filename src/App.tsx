@@ -6,7 +6,7 @@ const RemoteAccounts = lazy(() => import("remote_a/App"));
 const RemoteCards = lazy(() => import("remote_cards/App"));
 
 type Page = "home" | "remote_a" | "remote_cards" | "not_found";
-
+const unused = 1;
 const navigation: { page: Page; path: string; label: string; icon: string }[] =
   [
     { page: "home", path: "/", label: "Tổng quan", icon: "◫" },
